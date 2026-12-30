@@ -1,6 +1,8 @@
 # Hi, I'm Naeem Ur Rahman 👋
 
-Electrical Engineering student at UET Mardan with a strong interest in cybersecurity, IoT and networking. Secretary General, IEEE Student Branch.
+**Electrical Engineering Student @ UET Mardan** · Cybersecurity & IoT Enthusiast · IEEE Member
+
+Secretary General, IEEE Student Branch · 📍 Mardan, Khyber Pakhtunkhwa, Pakistan
 
 ## 🚀 Featured project — [Magic Tiles](https://github.com/naeemurrahman-ee/magic-tiles-dsa)
 
@@ -13,8 +15,8 @@ A rhythm game built in **C++17 + SFML** where every core data structure is writt
 
 ## What I work on
 - Electrical engineering: circuit design, simulation, AutoCAD Electrical
+- Cybersecurity fundamentals, IoT and networking
 - C / C++ and data structures
-- Cybersecurity fundamentals and networking
 
 ## Projects
 - **[Magic Tiles](https://github.com/naeemurrahman-ee/magic-tiles-dsa)** — rhythm game in C++17 + SFML where every data structure is hand-written (EE-203 DSA)
@@ -25,4 +27,4 @@ A rhythm game built in **C++17 + SFML** where every core data structure is writt
 Google Foundations of Cybersecurity · Cisco Introduction to Cybersecurity · DESC cybersecurity program
 
 ## Connect
-📍 Pakistan · 🔗 [LinkedIn](https://www.linkedin.com/in/naeem-ur-rahman-ba2610394)
+🔗 [LinkedIn](https://www.linkedin.com/in/naeem-ur-rahman-ba2610394)
